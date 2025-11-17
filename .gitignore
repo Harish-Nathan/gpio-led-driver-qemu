@@ -1,0 +1,8 @@
+*.o
+*.ko
+*.mod
+*.mod.*
+Module.symvers
+modules.order
+test_ioctl
+*.swp
